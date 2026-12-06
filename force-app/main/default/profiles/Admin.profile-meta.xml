@@ -7,7 +7,7 @@
     <fieldPermissions>
         <editable>false</editable>
         <field>Contact.PrimaryCertification__c</field>
-        <readable>false</readable>
+        <readable>true</readable>
     </fieldPermissions>
     <recordTypeVisibilities>
         <default>false</default>
