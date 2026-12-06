@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PrimaryCertification__c</fullName>
+    <description>Primary certification type for this contact</description>
+    <externalId>false</externalId>
+    <formula>IF(AND(INCLUDES(atlas1__Positions__c, &apos;Team Facilitator&apos;), ISPICKVAL(atlas1__FacilitatorStatus__c, &apos;Certified-Active&apos;)), &apos;Team Facilitator&apos;, IF(AND(INCLUDES(atlas1__Positions__c, &apos;Trainer&apos;), ISPICKVAL(atlas1__TrainerStatus__c, &apos;Certified-Active&apos;)), &apos;Trainer&apos;, IF(AND(INCLUDES(atlas1__Positions__c, &apos;Client&apos;), ISPICKVAL(atlas1__ClientStatus__c, &apos;Certified-Active&apos;)), &apos;Client&apos;, &apos;&apos;)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Primary Certification</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
