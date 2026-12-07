@@ -7,6 +7,11 @@
         <quickActionLayoutColumns>
             <quickActionLayoutItems>
                 <emptySpace>false</emptySpace>
+                <field>FacilitatorRegion__c</field>
+                <uiBehavior>Edit</uiBehavior>
+            </quickActionLayoutItems>
+            <quickActionLayoutItems>
+                <emptySpace>false</emptySpace>
                 <field>atlas1__FacilitatorStatus__c</field>
                 <uiBehavior>Edit</uiBehavior>
             </quickActionLayoutItems>

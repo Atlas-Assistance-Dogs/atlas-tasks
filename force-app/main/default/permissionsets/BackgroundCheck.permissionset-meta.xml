@@ -8,6 +8,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Contact.FacilitatorRegion__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>atlas1__BackgroundCheck__c.atlas1__Notes__c</field>
         <readable>true</readable>
     </fieldPermissions>
